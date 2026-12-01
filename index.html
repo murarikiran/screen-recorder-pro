@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Screen Recorder Pro: screen recording and capture for Windows</title>
+  <meta name="description" content="Record your screen, take screenshots and edit both on your Windows PC. Free to download. Your recordings are never uploaded.">
+  <meta name="theme-color" content="#07152B">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Screen Recorder Pro">
+  <meta property="og:description" content="Screen recording, screenshots and editing for Windows. Free to download.">
+  <!-- Social sites need full addresses here: change them if the site moves. -->
+  <meta property="og:url" content="https://murarikiran.github.io/screen-recorder-pro/">
+  <meta property="og:image" content="https://murarikiran.github.io/screen-recorder-pro/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://murarikiran.github.io/screen-recorder-pro/">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="stage-colour">
+    <header class="top wrap">
+      <a class="brand" href="#main">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="9" fill="#D9222B"/>
+          <g fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round">
+            <rect x="8" y="13" width="17" height="14" rx="3"/>
+            <path d="M25 18.5 32 15v10l-7-3.500"/>
+          </g>
+        </svg>
+        <span>Screen Recorder Pro</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#capture">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#questions">Questions</a>
+        <a class="button button-small" href="#download">Download</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-words">
+          <h1 id="hero-title">Draw a box.<br>Hit record.</h1>
+          <div class="hero-side">
+            <p>Screen Recorder Pro records video, takes screenshots and edits both, on your Windows&nbsp;PC.</p>
+            <div class="actions">
+              <a class="button" href="https://github.com/murarikiran/screen-recorder-pro/releases/latest">Download for Windows</a>
+              <span class="fine">Free edition. Windows 10 or later, 64-bit.</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="demo" data-demo>
+          <div class="screen" data-screen>
+            <img src="img/dashboard.webp" width="2000" height="1250" draggable="false" fetchpriority="high"
+                 alt="The Screen Recorder Pro dashboard: capture modes, a Start Recording button, audio switches, recording settings and recent recordings.">
+            <div class="marquee" data-marquee aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <output class="marquee-size" data-size>1874 × 1154</output>
+            </div>
+          </div>
+          <div class="recorder" data-recorder hidden>
+            <span class="recorder-dot" aria-hidden="true"></span>
+            <span class="recorder-state" data-state role="status">Ready</span>
+            <span class="recorder-time" data-time>00:00:00</span>
+            <button type="button" class="recorder-primary" data-record>Record</button>
+            <button type="button" data-pause hidden>Pause</button>
+            <button type="button" data-stop hidden>Stop</button>
+          </div>
+          <figcaption data-hint hidden>
+            <span class="hint-fine">Try it: drag on the picture, then press Record.</span>
+            <span class="hint-touch">Try the controls: press Record.</span>
+            This demo records nothing.
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+  </div>
+
+  <section id="capture" class="section wrap" aria-labelledby="capture-title">
+    <div class="section-head">
+      <h2 id="capture-title">Record exactly the part you mean</h2>
+      <p>Pick what goes into the video. Screenshots use the same choices, with timed and scrolling capture as well.</p>
+    </div>
+    <div class="modes" data-modes data-mode="full">
+      <fieldset>
+        <legend class="visually-hidden">What to record</legend>
+        <label><input type="radio" name="mode" value="full" checked><span><strong>Full screen</strong>Everything on one monitor.</span></label>
+        <label><input type="radio" name="mode" value="region"><span><strong>Region</strong>A box you draw, at any size.</span></label>
+        <label><input type="radio" name="mode" value="window"><span><strong>Window</strong>One window you choose, or the one in front.</span></label>
+        <label><input type="radio" name="mode" value="all"><span><strong>All monitors</strong>Your whole desk in one video.</span></label>
+        <label><input type="radio" name="mode" value="webcam"><span><strong>Webcam only</strong>Just you, for a quick message.</span></label>
+      </fieldset>
+      <div class="desk" aria-hidden="true">
+        <div class="monitor monitor-main">
+          <div class="pane pane-a"><b></b><s></s><s></s><s></s><em></em></div>
+          <div class="pane pane-b"><b></b><s></s><s></s></div>
+          <div class="cam"><svg viewBox="0 0 40 40"><circle cx="20" cy="15" r="7"/><path d="M7 36c1-8 7-12 13-12s12 4 13 12z"/></svg></div>
+        </div>
+        <div class="monitor monitor-second">
+          <div class="pane pane-c"><b></b><s></s><s></s><s></s><s></s></div>
+        </div>
+        <div class="marquee desk-marquee"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" aria-labelledby="edit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="edit-title">Fix it before you share it</h2>
+        <p>Each screenshot and recording opens as soon as it is saved, with its editor one click away.</p>
+      </div>
+
+      <div class="edit-picture">
+        <figure class="shot">
+          <img src="img/annotated.webp" width="1282" height="722" loading="lazy"
+               alt="A sample screenshot marked up with a red box around one bar of a chart, an arrow and a note, a numbered marker, and an account number blacked out.">
+          <figcaption>A sample screenshot, marked up in the image editor.</figcaption>
+        </figure>
+        <div>
+          <h3>Point at it, and hide what is private</h3>
+          <p>Add arrows, boxes, text, numbered steps and highlighter. Black out account numbers and passwords with Redact, or soften other areas with blur and pixelate.</p>
+          <p>Saving makes a new file, so your original screenshot stays as it was.</p>
+        </div>
+      </div>
+
+      <div class="edit-video">
+        <div class="edit-video-words">
+          <h3>Cut the take down to the good part</h3>
+          <p>Trim, split and join clips, change speed, rotate, add filters, fades, text and music. Export as MP4, MKV, MOV, WebM, GIF or MP3.</p>
+        </div>
+        <figure class="shot">
+          <img src="img/video-editor.webp" width="2000" height="1250" loading="lazy"
+               alt="The video editor with a preview, three clips on the timeline and export settings.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="during-title">
+    <div class="section-head">
+      <h2 id="during-title">While you are recording</h2>
+      <p>A small control bar stays on screen with the timer, pause and stop.</p>
+    </div>
+    <dl class="features">
+      <div><dt>Webcam in the picture</dt><dd>Show your camera in a corner, as a circle or a rounded box.</dd></div>
+      <div><dt>Clicks people can follow</dt><dd>Ring each click and put a spotlight around the pointer.</dd></div>
+      <div><dt>Shortcuts on screen</dt><dd>Show the keys you press. By default only shortcuts appear, so typed passwords do not.</dd></div>
+      <div><dt>Draw while you explain</dt><dd>Sketch on the live screen, then carry on working.</dd></div>
+      <div><dt>Sound from both sides</dt><dd>Record system audio and microphone, on separate tracks if you like, with noise suppression or push-to-talk.</dd></div>
+      <div><dt>Timing that looks after itself</dt><dd>Count down, stop automatically, split long recordings or schedule one for later.</dd></div>
+      <div><dt>Interrupted, not lost</dt><dd>If the app or PC stops mid-recording, you are offered the recording back at next start.</dd></div>
+      <div><dt>Always within reach</dt><dd>A movable toolbar, a tray menu and keyboard shortcuts you can change.</dd></div>
+    </dl>
+    <table class="specs">
+      <caption>Video options</caption>
+      <tbody>
+        <tr><th scope="row">File types</th><td>MP4, MKV, MOV, AVI, WebM</td></tr>
+        <tr><th scope="row">Video formats</th><td>H.264, H.265, AV1, using your graphics card when it can</td></tr>
+        <tr><th scope="row">Size</th><td>From 480p to 4K, never enlarged beyond your screen</td></tr>
+        <tr><th scope="row">Frame rate</th><td>24, 30, 60 or 120 per second. What your PC keeps up with depends on its hardware.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="privacy" class="section stage-colour" aria-labelledby="privacy-title">
+    <div class="wrap privacy">
+      <h2 id="privacy-title">Your recordings stay on your PC</h2>
+      <ul>
+        <li><strong>Nothing is uploaded.</strong> Videos and screenshots are saved to your own folders.</li>
+        <li><strong>No tracking.</strong> The app collects no usage data and sends no crash reports.</li>
+        <li><strong>No surprises.</strong> It records only when you start it, or at a time you scheduled, and always shows that it is recording.</li>
+        <li><strong>One reason to go online.</strong> It checks GitHub for updates. You can switch that off.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="download" class="section wrap download" aria-labelledby="download-title">
+    <div>
+      <h2 id="download-title">Download Screen Recorder Pro</h2>
+      <p>Free edition for 64-bit Windows 10, version 2004 or later. The installer is about 150&nbsp;MB.</p>
+      <p><a class="button" href="https://github.com/murarikiran/screen-recorder-pro/releases/latest">Get the latest installer</a></p>
+      <p class="fine">Opens the release page on GitHub.</p>
+    </div>
+    <ol class="steps">
+      <li><strong>Download the file ending in .msi</strong>It is listed under Assets on the release page.</li>
+      <li><strong>Run it</strong>The installer is not code-signed yet, so Windows may warn you. Before continuing, check that the file’s SHA-256 matches the one on the release page, using <code>Get-FileHash</code> in PowerShell.</li>
+      <li><strong>Start capturing</strong>The app opens, adds a desktop shortcut and starts with Windows. You can switch either off during setup. Later versions are offered inside the app.</li>
+    </ol>
+  </section>
+
+  <section id="questions" class="section section-tint" aria-labelledby="questions-title">
+    <div class="wrap questions">
+      <h2 id="questions-title">Questions</h2>
+      <div>
+        <details>
+          <summary>Does it add a watermark?</summary>
+          <p>No. Your videos and screenshots have no watermark.</p>
+        </details>
+        <details>
+          <summary>How long can a recording be?</summary>
+          <p>The app sets no time limit, but one uninterrupted stretch of audio holds about six hours. For longer sessions, turn on file splitting.</p>
+        </details>
+        <details>
+          <summary>Where are my files saved?</summary>
+          <p>Recordings go to Videos\Screen Recorder Pro and screenshots to Pictures\Screen Recorder Pro. You can choose other folders in Settings.</p>
+        </details>
+        <details>
+          <summary>Does it work on Windows 11, or on a Mac?</summary>
+          <p>It is built for Windows. It has been developed on Windows 10 and has not been tested on Windows 11 yet. There is no Mac version.</p>
+        </details>
+        <details>
+          <summary>How do I remove it?</summary>
+          <p>Use Settings, then Advanced, then Uninstall in the app, or Windows Settings, then Apps. Your recordings and screenshots are kept.</p>
+        </details>
+        <details>
+          <summary>Where do I report a problem?</summary>
+          <p><a href="https://github.com/murarikiran/screen-recorder-pro/issues">Open an issue on GitHub</a>. Issues are public, so leave out anything private.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="stage-colour foot">
+    <div class="wrap">
+      <p><strong>Screen Recorder Pro</strong> by GenZApps</p>
+      <nav aria-label="Footer">
+        <a href="https://genzapps.in">genzapps.in</a>
+        <a href="https://github.com/murarikiran/screen-recorder-pro/releases">All versions</a>
+        <a href="https://github.com/murarikiran/screen-recorder-pro/issues">Report a problem</a>
+      </nav>
+      <p class="fine">© 2026 GenZApps. Uses an LGPL build of <a href="https://ffmpeg.org">FFmpeg</a>; licence and third-party notices are installed with the app. Please record other people only with their consent.</p>
+    </div>
+  </footer>
+</body>
+</html>
